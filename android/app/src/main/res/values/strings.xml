@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Calcul Gold</string>
+    <string name="title_activity_main">Calcul Gold</string>
+    <string name="package_name">com.ben.calculgold</string>
+    <string name="custom_url_scheme">com.ben.calculgold</string>
+</resources>
